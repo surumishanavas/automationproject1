@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-01T15:09:20 IST" name="Default suite" finished-at="2025-12-01T15:09:50 IST" duration-ms="29883">
+    <groups>
+    </groups>
+    <test started-at="2025-12-01T15:09:20 IST" name="Default test" finished-at="2025-12-01T15:09:50 IST" duration-ms="29883">
+      <class name="projectTestpkg.Testprojectclass">
+        <test-method is-config="true" signature="browserSetup()[pri:0, instance:projectTestpkg.Testprojectclass@31f9b85e]" started-at="2025-12-01T15:09:20 IST" name="browserSetup" finished-at="2025-12-01T15:09:24 IST" duration-ms="3927" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserSetup -->
+        <test-method signature="verifytest()[pri:0, instance:projectTestpkg.Testprojectclass@31f9b85e]" started-at="2025-12-01T15:09:24 IST" name="verifytest" finished-at="2025-12-01T15:09:50 IST" duration-ms="25905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifytest -->
+      </class> <!-- projectTestpkg.Testprojectclass -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
